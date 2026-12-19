@@ -2,14 +2,9 @@
 class CodexHarnessAdapter < Formula
   desc "Use the Codex desktop app to drive Claude Code and Pi over local SSH"
   homepage "https://github.com/slovx2/litch"
-  url "https://github.com/slovx2/litch/archive/refs/tags/v0.61.0.tar.gz"
-  sha256 "83a23136da9ceb81ea79bf3d65d052a20205d97dc466ecf41883b607ed707c0b"
+  url "https://github.com/slovx2/litch/archive/refs/tags/v0.61.1.tar.gz"
+  sha256 "e9d1f8e4629bf0d4d0854aee531c3d57c7d4b1bf0e5e75fff14be4bfc822726a"
   license "MIT"
-
-  bottle do
-    root_url "https://github.com/slovx2/homebrew-tap/releases/download/codex-harness-adapter-0.61.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe: "c84d801ba616d2bf53e2ccbb8a69589ae3ae217b7ceee388d278d6f85ad46e16"
-  end
 
   depends_on "go" => :build
   depends_on :macos
