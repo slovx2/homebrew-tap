@@ -6,6 +6,11 @@ class CodexHarnessAdapter < Formula
   sha256 "b5b57f34d8d88a0bfd45b30326e78a9c822a7dc90e9da2f027c17a0b1bbbe954"
   license "MIT"
 
+  bottle do
+    root_url "https://github.com/slovx2/homebrew-tap/releases/download/codex-harness-adapter-0.62.1"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "f06bca04ca6a7efe208643d6ee0a9f3cf81c4b21816e07b8acb9fdaf2048ebf3"
+  end
+
   depends_on "go" => :build
   depends_on :macos
   depends_on "node@24"
